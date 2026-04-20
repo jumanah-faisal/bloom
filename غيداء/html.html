@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بلوم - اكتشف الجمال والأناقة">
+    <title>بلوم | Bloom</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+
+<header>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <a href="#" class="logo">
+        <img src="photo_5996682048359304215_x__1_-removebg-preview (1).png" 
+             alt="شعار بلوم">
+    </a>
+
+    <nav class="navbar">
+        <a href="#home">الرئيسية</a> <!-- المبرمجة جمانه القمر  -->
+        <a href="#about">عن بلوم</a>
+        <a href="#product">المنتجات</a>
+        <a href="#review">آراء العملاء</a>
+        <a href="#contact">اتصل بنا</a>
+    </nav>
+
+    <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+        <a href="#" class="fas fa-shopping-cart"></a>
+        <a href="#" class="fas fa-user"></a>
+    </div>
+</header>
+
+
+
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href'))?.scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
